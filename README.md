@@ -41,9 +41,7 @@ Applications
 
 Project Status
 
-Prototype development.
-
-Team Members
+Prototype development
 
 ## Team Members
 
